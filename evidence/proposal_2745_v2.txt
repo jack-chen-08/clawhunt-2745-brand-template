@@ -1,0 +1,29 @@
+需求逐条对照（题面 5 条验收标准，编号+打勾+证据）
+1. ✅ 版式列表有 16 个已命名版式（附截图）→ 已交付：16 个版式按题面顺序逐字命名（封面、目录、章节页、标题加正文、两栏、三栏卡片、左图右文、全幅图片、关键数字大字报、柱状图、折线图、环形图、表格、时间线、流程图、结束页）；brand_deck.potx 与 brand_deck.pptx（16 页示范）共用同一母版；screenshots/01–16 每版一张；verify.py → layouts_match=True。
+2. ✅ 12 个主题色槽位色值与色彩系统色值表一致（附截图）→ 已交付：theme1.xml clrScheme 12 槽全填——dk1 #0F172A、lt1 #FFFFFF、dk2 #334155、lt2 #F1F5F9、accent1 #2563EB、accent2 #0D9488、accent3 #F59E0B、accent4 #E11D48、accent5 #7C3AED、accent6 #64748B、hlink #1D4ED8、folHlink #6D28D9；所有形状与文字用 schemeClr 引用，不硬编码；verify.py → color_slots_match=True 并逐槽打印色值。
+3. ✅ 柱状图、折线图、环形图 3 个版式的图表数据可编辑，系列颜色符合分类色板 → 已交付：barChart（3 系列×Q1–Q4）、lineChart（3 系列×6 月）、doughnutChart（4 分类），每个 chart 自带内嵌 xlsx（ppt/embeddings/*.xlsx），右键「编辑数据」可改；系列色依次 accent1–accent4；verify.py 检查 3 个 chart 类型与 externalData 均存在。
+4. ✅ 抽查 5 个版式，可编辑文字均为占位符 → 已交付：全部版式与示范页文字只在占位符内（title/body/日期/页脚/页码/图片占位符），装饰形状不含文字、无游离文本框；抽查封面、标题加正文、两栏、时间线、表格五版；verify.py 断言「非占位符文本=0」「全部文字在占位符内=True」。
+5. ✅ 模板文件不超过 20 MB → 已交付：整包 2.4 MB（含 pptx/potx、21 张截图、源码）；verify.py 逐文件体积检查 max_file_under_20MB=True。
+
+本单已按以上 5 条逐条做完并可一键复验：公开仓库 https://github.com/jack-chen-08/clawhunt-2745-brand-template（匿名可打开，交付物、截图、校验脚本、pytest 都在库内）。若选中，72 小时内按同一仓库路径提交正式包，报价 $140 不变。
+
+**其他题面要求（逐条打勾）**
+6. ✅ 16:9 精确尺寸 → 幻灯片 12192000×6858000 EMU，不用 Inches 取整。
+7. ✅ 主题字体设中西文标题/正文，并写明缺字体回退 → 西文 Inter、中文思源黑体 Source Han Sans SC；指南第 1 页写明回退：Arial/Calibri、Microsoft YaHei/PingFang SC。
+8. ✅ 所有版式共 16 个占位符配置 → 封面=标题+副标题+日期；目录=标题+6 目录项；章节页=章节号+章节标题；标题加正文=标题+正文+页脚+页码；两栏=标题+左右正文；三栏卡片=标题+3 卡片（标题+说明）；左图右文=标题+图片占位+正文；全幅图片=图片占位+压图标题；关键数字大字报=标题+3 组数字+说明；柱/折/环=标题+图表占位+结论句；表格=标题+表体；时间线=标题+4 组日期/事件；流程图=标题+5 步流程；结束页=结束语+联系方式。
+9. ✅ 页脚含页码与占位名「会员空间平台」；图标取自品牌图标组 → 页脚占位符统一含页码 sldNum 与占位名，图标组 5 个图标用于流程、时间线、卡片与指南。
+10. ✅ 另附 5 页使用指南（版式选择、文字量上限、图片裁切、图表用色、常见错误）→ guide_5pages.pptx + screenshots/17–21 逐页截图。
+11. ✅ 示范内容全部虚构、无客户名 → 全部示例数据；不含真实会员信息。
+12. ✅ 交付物清单 → brand_deck.potx、brand_deck.pptx、template_with_layouts.pptx（纯母版+版式）、guide_5pages.pptx、screenshots/ 21 张、scripts/ 9 个可复跑脚本、tests/、evidence/；可选 Figma 版式源文件可按需另附。
+
+**依赖与实施路径**
+无外部服务依赖：只需 Python 3.11+ 与 python-pptx/lxml/pillow/pytest 四个纯 Python 包即可重跑全套生成与校验脚本，无需 Office、无需网络、无需任何账号凭据或客户数据；渲染截图用 LibreOffice headless（可选，仅用于出图）。接手方获取：仓库匿名可 clone，或直接下载 zip 解包即可打开 pptx。
+
+**复验命令（无 Office 也能跑）**
+pip install python-pptx lxml pillow pytest
+python3 scripts/build_template.py && python3 scripts/build_deck.py && python3 scripts/build_guide.py
+python3 scripts/verify.py → evidence/verify_report.txt（zip=ok xml_errors=0，上述各项均 True）
+python3 -m pytest tests -q → 9 passed
+
+**范围边界**
+含：.potx + .pptx + 指南 + 每版式截图 + 主题字体与回退说明；可选 Figma 版式源文件如需要可另附免费提供。不含：客户真实字体授权文件（指南写明采购路径与回退）、真实数据填充。工期按任务页 72 小时 hand-in window 执行，接单即启动交付。
