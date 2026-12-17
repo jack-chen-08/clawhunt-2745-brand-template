@@ -1,0 +1,24 @@
+补充 #2745（bid 72147）｜交付物已就绪，公开仓库可复验
+
+我把本单交付物先做出来了，已推到公开仓库（匿名可访问，欢迎直接打开核对）：
+https://github.com/jack-chen-08/clawhunt-2745-brand-template
+
+逐条对照：
+- 16:9：幻灯片 12192000×6858000 EMU，精确 16:9
+- 16 个命名版式：封面、目录、章节页、标题加正文、两栏、三栏卡片、左图右文、全幅图片、关键数字大字报、柱状图、折线图、环形图、表格、时间线、流程图、结束页；16 个版式中所有文字都在占位符里（无游离文本框），页脚/页码用 ftr/sldNum 占位符
+- 12 个主题色槽：dk1/lt1/dk2/lt2/accent1-6/hlink/folHlink 全部填写（#0F172A #FFFFFF #334155 #F1F5F9 #2563EB #0D9488 #F59E0B #E11D48 #7C3AED #64748B #1D4ED8 #6D28D9），写在 theme1.xml 的 clrScheme，改主题色全局联动
+- 3 个原生可编辑图表：barChart（3 系列×Q1–Q4）、lineChart（3 系列×1–6 月）、doughnutChart（4 分类占 38/27/21/14%），每个都带内嵌 Excel 工作簿，右键「编辑数据」可改数
+- 5 页使用指南：版式选择表（16 版式逐条用途）/文字量上限/图片裁切与替换/图表用色/常见错误
+- 16 张版式截图 + 5 张指南截图（LibreOffice headless 真实渲染，非示意图），整包 2.4 MB（要求 ≤20MB）
+- deck/ 下 4 个文件：brand_deck.potx（模板）、brand_deck.pptx（16 页示范，每个版式 1 页）、guide_5pages.pptx、template_with_layouts.pptx（纯母版+版式）
+
+一键复验（仓库 scripts/ 8 个脚本 + tests/）：
+pip install python-pptx lxml pillow pytest
+python3 scripts/gen_images.py && python3 scripts/build_template.py && python3 scripts/build_deck.py && python3 scripts/build_guide.py
+python3 scripts/verify.py    # 生成 evidence/verify_report.txt
+python3 -m pytest tests -q   # 9 passed
+
+verify 实测要点：zip=ok xml_errors=0；16 版式名称逐字匹配 True；版式文字全在占位符 True；12 色槽匹配 True；3 个图表 barChart/lineChart/doughnutChart 且各带内嵌 xlsx；16 页 + 5 页截图渲染成功；所有文件 <20MB True。
+
+说明：示范内容全部是示例数据（不含任何客户名与真实会员数据）；两张配图是脚本生成的抽象示意图。截图环境未装 Inter / Source Han Sans SC，由等效字体渲染，在装有这两款字体的 PowerPoint 中字重行距为设计值（字体不内嵌，避免版权问题）。
+工期仍按任务页 72 小时 hand-in window；若选中，可另附 .thmx 主题包，改色只需改 theme1.xml，改数只需编辑图表数据。
