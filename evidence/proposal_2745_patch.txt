@@ -1,0 +1,29 @@
+本单已按题面 5 条验收标准逐条做完并可一键复验：公开仓库 https://github.com/jack-chen-08/clawhunt-2745-brand-template（匿名可打开，交付物、截图、校验脚本、pytest 都在库内）。若选中，72 小时内按同一仓库路径提交正式包，报价 $140 不变。
+
+**AC1 · 16 个已命名版式（附截图）**
+16 个版式按题面顺序逐字命名：封面、目录、章节页、标题加正文、两栏、三栏卡片、左图右文、全幅图片、关键数字大字报、柱状图、折线图、环形图、表格、时间线、流程图、结束页。brand_deck.potx 与 brand_deck.pptx（16 页示范）共用同一母版，版式列表一致；幻灯片尺寸 12192000×6858000 EMU，精确 16:9（不用 Inches(13.333) 取整）。screenshots/01–16 为每个版式一张（LibreOffice headless 渲染，非示意图）。复验：python3 scripts/verify.py → layouts_match=True，16 个名称按清单逐字比对。每个版式的占位符配置：封面=标题+副标题+日期；目录=标题+6 条目录项；章节页=章节号+章节标题；标题加正文=标题+正文+页脚+页码；两栏=标题+左右正文；三栏卡片=标题+3 张卡片（卡片内标题+说明）；左图右文=标题+图片占位+正文；全幅图片=图片占位+压图标题；关键数字大字报=标题+3 组数字+说明；柱状图/折线图/环形图=标题+图表占位+结论句；表格=标题+表体；时间线=标题+4 组日期/事件；流程图=标题+5 步流程；结束页=结束语+联系方式。页脚统一含页码占位符与占位名「会员空间平台」，图标取自品牌图标组。
+
+**AC2 · 12 个主题色槽位（附色值对照）**
+主题 theme1.xml 的 clrScheme 12 槽全部填充：dk1 #0F172A、lt1 #FFFFFF、dk2 #334155、lt2 #F1F5F9、accent1 #2563EB、accent2 #0D9488、accent3 #F59E0B、accent4 #E11D48、accent5 #7C3AED、accent6 #64748B、hlink #1D4ED8、folHlink #6D28D9。版式、示范页、表格、图表字体与形状一律用 schemeClr 引用，不硬编码 RGB；客户改主题色一次全链路联动。主题字体：西文标题/正文 Inter，中日韩思源黑体 Source Han Sans SC；指南第 1 页写明缺品牌字体时的回退：西文 Arial/Calibri，中文 Microsoft YaHei/PingFang SC。复验：verify.py → color_slots_match=True 并逐槽打印十六进制值。
+
+**AC3 · 柱状图/折线图/环形图，图表数据可编辑**
+3 个版式各含 1 个原生 chart：柱状图 barChart（3 系列×Q1–Q4，示例为会员企业数）、折线图 lineChart（3 系列×6 月，示例为资源对接数）、环形图 doughnutChart（4 分类，示例为工单来源占比）。每个 chart 自带内嵌 xlsx（ppt/embeddings/*.xlsx），PowerPoint 右键「编辑数据」即可改数值与分类，也可直接在 Excel 里改后回落；系列颜色依次使用数据可视化分类色板 accent1–accent4（柱：accent1/2/3；线：accent1/2/3；环：accent1/2/3/4），环图琥珀扇区单独设深色数据标签保证可读。复验：verify.py 检查 3 个 chart 部件类型（barChart/lineChart/doughnutChart）与 externalData 引用，全部存在；解包 zip 可看到 3 个内嵌 xlsx。
+
+**AC4 · 抽查 5 个版式，可编辑文字均为占位符**
+全部版式与示范页的可编辑文字只放在占位符（title/body/日期/页脚/页码/图片占位符）里，装饰性色块、分隔线不含文字；没有游离文本框。verify.py 断言「版式内非占位符文本=0」「所有版式文字都在占位符内=True」。抽查 5 版：①封面（标题/副标题/日期三个占位符）②标题加正文（标题/正文/页脚/页码）③两栏（左、右正文占位符）④时间线（4 个日期+4 个事件占位符）⑤表格（标题占位符+表格体）。替换方法：PowerPoint「视图→幻灯片母版→插入版式」即可从版式新建页，全部文字点占位符直接改。
+
+**AC5 · 模板文件不超过 20 MB**
+整包 2.4 MB（含 pptx/potx、21 张截图、全部源码）。verify.py 逐文件检查体积，max_file_under_20MB=True。演示内容全部虚构示例数据，不含客户名称、不含真实会员信息。
+
+**另附 5 页使用指南（使用指南.pptx）**
+对应 screenshots/17–21：①版式选择：16 版式用途、推荐编号与适用场景表；②文字量上限：每类占位符的字数与字号上限（标题 24 字/正文 180 字等）；③图片裁切：全幅图片与左图右文的替换、填充、裁切步骤；④图表用色：系列色顺序与「编辑数据」改法；⑤常见错误：勿拉文本框、勿硬编码颜色、勿超字数、勿删页脚占位符。
+
+**复验（无 Office 也能跑）**
+pip install python-pptx lxml pillow pytest
+python3 scripts/build_template.py && python3 scripts/build_deck.py && python3 scripts/build_guide.py
+python3 scripts/verify.py → evidence/verify_report.txt（zip=ok xml_errors=0，上述 5 项均 True）
+python3 -m pytest tests -q → 9 passed
+预期输出示例：zip=ok xml_errors=0 / layouts_match=True / color_slots_match=True / charts=3 / all_text_in_placeholders=True / max_file_under_20MB=True。
+
+**交付清单与边界**
+含：brand_deck.potx（模板）+ brand_deck.pptx（16 页示范）+ template_with_layouts.pptx（纯母版+版式）+ 使用指南.pptx + screenshots/ 21 张 + scripts/ 9 个可复跑脚本 + tests/ + evidence/。范围边界：客户真实字体授权文件不随包分发（已在指南写明回退与采购路径）；不填真实数据（全部示例数据）；可选 Figma 版式源文件可根据需要另附，不影响本单交付。工期按任务页 72 小时 hand-in window 执行，接单即启动交付。
