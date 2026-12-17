@@ -1,0 +1,1154 @@
+{
+ "brand_deck_pptx": {
+  "file": "deck/brand_deck.pptx",
+  "size_kb": 155.8,
+  "zip_test": "ok",
+  "xml_parse_errors": [],
+  "theme_name": "会员空间平台 Brand Theme",
+  "color_scheme": {
+   "dk1": "0F172A",
+   "lt1": "FFFFFF",
+   "dk2": "334155",
+   "lt2": "F1F5F9",
+   "accent1": "2563EB",
+   "accent2": "0D9488",
+   "accent3": "F59E0B",
+   "accent4": "E11D48",
+   "accent5": "7C3AED",
+   "accent6": "64748B",
+   "hlink": "1D4ED8",
+   "folHlink": "6D28D9"
+  },
+  "color_scheme_ok": true,
+  "fonts": {
+   "major_latin": "Inter",
+   "major_ea": "Source Han Sans SC",
+   "minor_latin": "Segoe UI",
+   "minor_ea": "Microsoft YaHei"
+  },
+  "fonts_ok": true,
+  "slide_emu": [
+   12192000,
+   6858000
+  ],
+  "slide_ratio": 1.7778,
+  "slide_16_9": true,
+  "layouts": [
+   "封面",
+   "目录",
+   "章节页",
+   "标题加正文",
+   "两栏",
+   "三栏卡片",
+   "左图右文",
+   "全幅图片",
+   "关键数字大字报",
+   "柱状图",
+   "折线图",
+   "环形图",
+   "表格",
+   "时间线",
+   "流程图",
+   "结束页"
+  ],
+  "layouts_count": 16,
+  "layouts_ok": true,
+  "layout_all_text_in_placeholders": true,
+  "layout_details": [
+   {
+    "name": "封面",
+    "placeholders": [
+     "ctrTitle#0",
+     "subTitle#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "目录",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "章节页",
+    "placeholders": [
+     "title#0",
+     "subTitle#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "标题加正文",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "两栏",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "三栏卡片",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "左图右文",
+    "placeholders": [
+     "title#0",
+     "pic#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "全幅图片",
+    "placeholders": [
+     "pic#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "关键数字大字报",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#4",
+     "body#2",
+     "body#5",
+     "body#3",
+     "body#6",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "柱状图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "折线图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "环形图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "表格",
+    "placeholders": [
+     "title#0",
+     "tbl#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "时间线",
+    "placeholders": [
+     "title#0",
+     "body#5",
+     "body#1",
+     "body#6",
+     "body#2",
+     "body#7",
+     "body#3",
+     "body#8",
+     "body#4",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "流程图",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "body#4",
+     "body#5",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "结束页",
+    "placeholders": [
+     "ctrTitle#0",
+     "subTitle#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   }
+  ],
+  "spot_check_layouts": {
+   "标题加正文": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "两栏": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "三栏卡片": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "时间线": {
+    "placeholders": [
+     "title#0",
+     "body#5",
+     "body#1",
+     "body#6",
+     "body#2",
+     "body#7",
+     "body#3",
+     "body#8",
+     "body#4",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "流程图": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "body#4",
+     "body#5",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   }
+  },
+  "slides_count": 16,
+  "chart_parts": [
+   "ppt/charts/chart1.xml",
+   "ppt/charts/chart2.xml",
+   "ppt/charts/chart3.xml"
+  ],
+  "chart_types": {
+   "ppt/charts/chart1.xml": "barChart",
+   "ppt/charts/chart2.xml": "lineChart",
+   "ppt/charts/chart3.xml": "doughnutChart"
+  },
+  "chart_series": {
+   "ppt/charts/chart1.xml": 3,
+   "ppt/charts/chart2.xml": 3,
+   "ppt/charts/chart3.xml": 1
+  },
+  "chart_srgb_colors": {
+   "ppt/charts/chart1.xml": [
+    "0D9488",
+    "2563EB",
+    "F59E0B"
+   ],
+   "ppt/charts/chart2.xml": [
+    "0D9488",
+    "2563EB",
+    "F59E0B"
+   ],
+   "ppt/charts/chart3.xml": [
+    "0D9488",
+    "2563EB",
+    "E11D48",
+    "F59E0B"
+   ]
+  },
+  "chart_categories": {
+   "ppt/charts/chart1.xml": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "ppt/charts/chart2.xml": [
+    "1月",
+    "2月",
+    "3月",
+    "4月",
+    "5月",
+    "6月",
+    "1月",
+    "2月",
+    "3月",
+    "4月",
+    "5月",
+    "6月",
+    "1月",
+    "2月",
+    "3月",
+    "4月",
+    "5月",
+    "6月"
+   ],
+   "ppt/charts/chart3.xml": [
+    "场地租赁",
+    "会员服务",
+    "资源对接",
+    "招商佣金"
+   ]
+  },
+  "chart_has_external_data": {
+   "ppt/charts/chart1.xml": true,
+   "ppt/charts/chart2.xml": true,
+   "ppt/charts/chart3.xml": true
+  },
+  "chart_embeddings": {
+   "ppt/charts/chart1.xml": [
+    "../embeddings/Microsoft_Excel_Sheet1.xlsx"
+   ],
+   "ppt/charts/chart2.xml": [
+    "../embeddings/Microsoft_Excel_Sheet2.xlsx"
+   ],
+   "ppt/charts/chart3.xml": [
+    "../embeddings/Microsoft_Excel_Sheet3.xlsx"
+   ]
+  },
+  "embeddings_present": [
+   "ppt/embeddings/Microsoft_Excel_Sheet1.xlsx",
+   "ppt/embeddings/Microsoft_Excel_Sheet2.xlsx",
+   "ppt/embeddings/Microsoft_Excel_Sheet3.xlsx"
+  ],
+  "slide_ph_stats": [
+   {
+    "slide": 1,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 3,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 4,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 5,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 6,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 7,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 8,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 9,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 10,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 11,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 12,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 13,
+    "table_rows": 6
+   },
+   {
+    "slide": 13,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 14,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 15,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 16,
+    "non_placeholder_text": []
+   }
+  ],
+  "main_content_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml",
+  "is_presentation_content_type": true
+ },
+ "brand_deck_potx": {
+  "file": "deck/brand_deck.potx",
+  "size_kb": 155.8,
+  "zip_test": "ok",
+  "xml_parse_errors": [],
+  "theme_name": "会员空间平台 Brand Theme",
+  "color_scheme": {
+   "dk1": "0F172A",
+   "lt1": "FFFFFF",
+   "dk2": "334155",
+   "lt2": "F1F5F9",
+   "accent1": "2563EB",
+   "accent2": "0D9488",
+   "accent3": "F59E0B",
+   "accent4": "E11D48",
+   "accent5": "7C3AED",
+   "accent6": "64748B",
+   "hlink": "1D4ED8",
+   "folHlink": "6D28D9"
+  },
+  "color_scheme_ok": true,
+  "fonts": {
+   "major_latin": "Inter",
+   "major_ea": "Source Han Sans SC",
+   "minor_latin": "Segoe UI",
+   "minor_ea": "Microsoft YaHei"
+  },
+  "fonts_ok": true,
+  "slide_emu": [
+   12192000,
+   6858000
+  ],
+  "slide_ratio": 1.7778,
+  "slide_16_9": true,
+  "layouts": [
+   "封面",
+   "目录",
+   "章节页",
+   "标题加正文",
+   "两栏",
+   "三栏卡片",
+   "左图右文",
+   "全幅图片",
+   "关键数字大字报",
+   "柱状图",
+   "折线图",
+   "环形图",
+   "表格",
+   "时间线",
+   "流程图",
+   "结束页"
+  ],
+  "layouts_count": 16,
+  "layouts_ok": true,
+  "layout_all_text_in_placeholders": true,
+  "layout_details": [
+   {
+    "name": "封面",
+    "placeholders": [
+     "ctrTitle#0",
+     "subTitle#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "目录",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "章节页",
+    "placeholders": [
+     "title#0",
+     "subTitle#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "标题加正文",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "两栏",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "三栏卡片",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "左图右文",
+    "placeholders": [
+     "title#0",
+     "pic#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "全幅图片",
+    "placeholders": [
+     "pic#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "关键数字大字报",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#4",
+     "body#2",
+     "body#5",
+     "body#3",
+     "body#6",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "柱状图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "折线图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "环形图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "表格",
+    "placeholders": [
+     "title#0",
+     "tbl#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "时间线",
+    "placeholders": [
+     "title#0",
+     "body#5",
+     "body#1",
+     "body#6",
+     "body#2",
+     "body#7",
+     "body#3",
+     "body#8",
+     "body#4",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "流程图",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "body#4",
+     "body#5",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "结束页",
+    "placeholders": [
+     "ctrTitle#0",
+     "subTitle#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   }
+  ],
+  "spot_check_layouts": {
+   "标题加正文": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "两栏": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "三栏卡片": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "时间线": {
+    "placeholders": [
+     "title#0",
+     "body#5",
+     "body#1",
+     "body#6",
+     "body#2",
+     "body#7",
+     "body#3",
+     "body#8",
+     "body#4",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "流程图": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "body#4",
+     "body#5",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   }
+  },
+  "main_content_type": "application/vnd.openxmlformats-officedocument.presentationml.template.main+xml",
+  "is_template_content_type": true
+ },
+ "guide_5pages_pptx": {
+  "file": "deck/guide_5pages.pptx",
+  "size_kb": 43.7,
+  "zip_test": "ok",
+  "xml_parse_errors": [],
+  "theme_name": "会员空间平台 Brand Theme",
+  "color_scheme": {
+   "dk1": "0F172A",
+   "lt1": "FFFFFF",
+   "dk2": "334155",
+   "lt2": "F1F5F9",
+   "accent1": "2563EB",
+   "accent2": "0D9488",
+   "accent3": "F59E0B",
+   "accent4": "E11D48",
+   "accent5": "7C3AED",
+   "accent6": "64748B",
+   "hlink": "1D4ED8",
+   "folHlink": "6D28D9"
+  },
+  "color_scheme_ok": true,
+  "fonts": {
+   "major_latin": "Inter",
+   "major_ea": "Source Han Sans SC",
+   "minor_latin": "Segoe UI",
+   "minor_ea": "Microsoft YaHei"
+  },
+  "fonts_ok": true,
+  "slide_emu": [
+   12192000,
+   6858000
+  ],
+  "slide_ratio": 1.7778,
+  "slide_16_9": true,
+  "layouts": [
+   "封面",
+   "目录",
+   "章节页",
+   "标题加正文",
+   "两栏",
+   "三栏卡片",
+   "左图右文",
+   "全幅图片",
+   "关键数字大字报",
+   "柱状图",
+   "折线图",
+   "环形图",
+   "表格",
+   "时间线",
+   "流程图",
+   "结束页"
+  ],
+  "layouts_count": 16,
+  "layouts_ok": true,
+  "layout_all_text_in_placeholders": true,
+  "layout_details": [
+   {
+    "name": "封面",
+    "placeholders": [
+     "ctrTitle#0",
+     "subTitle#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "目录",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "章节页",
+    "placeholders": [
+     "title#0",
+     "subTitle#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "标题加正文",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "两栏",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "三栏卡片",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "左图右文",
+    "placeholders": [
+     "title#0",
+     "pic#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "全幅图片",
+    "placeholders": [
+     "pic#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "关键数字大字报",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#4",
+     "body#2",
+     "body#5",
+     "body#3",
+     "body#6",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "柱状图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "折线图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "环形图",
+    "placeholders": [
+     "title#0",
+     "chart#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "表格",
+    "placeholders": [
+     "title#0",
+     "tbl#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "时间线",
+    "placeholders": [
+     "title#0",
+     "body#5",
+     "body#1",
+     "body#6",
+     "body#2",
+     "body#7",
+     "body#3",
+     "body#8",
+     "body#4",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "流程图",
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "body#4",
+     "body#5",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "name": "结束页",
+    "placeholders": [
+     "ctrTitle#0",
+     "subTitle#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "text_shapes": 2,
+    "non_placeholder_text": []
+   }
+  ],
+  "spot_check_layouts": {
+   "标题加正文": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "两栏": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "三栏卡片": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "时间线": {
+    "placeholders": [
+     "title#0",
+     "body#5",
+     "body#1",
+     "body#6",
+     "body#2",
+     "body#7",
+     "body#3",
+     "body#8",
+     "body#4",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   },
+   "流程图": {
+    "placeholders": [
+     "title#0",
+     "body#1",
+     "body#2",
+     "body#3",
+     "body#4",
+     "body#5",
+     "ftr#11",
+     "sldNum#12"
+    ],
+    "non_placeholder_text": []
+   }
+  },
+  "slides_count": 5,
+  "chart_parts": [],
+  "chart_types": {},
+  "chart_series": {},
+  "embeddings_present": [],
+  "slide_ph_stats": [
+   {
+    "slide": 1,
+    "table_rows": 17
+   },
+   {
+    "slide": 1,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 2,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 3,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 4,
+    "non_placeholder_text": []
+   },
+   {
+    "slide": 5,
+    "non_placeholder_text": []
+   }
+  ],
+  "main_content_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml"
+ },
+ "size_limit_ok": true
+}

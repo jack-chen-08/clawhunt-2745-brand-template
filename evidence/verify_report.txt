@@ -1,0 +1,50 @@
+== 2745 交付物校验报告 ==
+brand_deck.pptx  155.8 KB  zip=ok  xml_errors=0
+slide size EMU=[12192000, 6858000] ratio=1.7778 16:9=True
+theme name: 会员空间平台 Brand Theme
+12 color slots match table: True
+   dk1       0F172A  (table 0F172A) 深色 1 墨黑
+   lt1       FFFFFF  (table FFFFFF) 浅色 1 纯白
+   dk2       334155  (table 334155) 深色 2 石墨
+   lt2       F1F5F9  (table F1F5F9) 浅色 2 雾白
+   accent1   2563EB  (table 2563EB) 着色 1 主蓝
+   accent2   0D9488  (table 0D9488) 着色 2 青
+   accent3   F59E0B  (table F59E0B) 着色 3 琥珀
+   accent4   E11D48  (table E11D48) 着色 4 玫红
+   accent5   7C3AED  (table 7C3AED) 着色 5 紫
+   accent6   64748B  (table 64748B) 着色 6 石灰
+   hlink     1D4ED8  (table 1D4ED8) 超链接
+   folHlink  6D28D9  (table 6D28D9) 已访问超链接
+fonts: {'major_latin': 'Inter', 'major_ea': 'Source Han Sans SC', 'minor_latin': 'Segoe UI', 'minor_ea': 'Microsoft YaHei'} ok=True
+layouts (16): 封面, 目录, 章节页, 标题加正文, 两栏, 三栏卡片, 左图右文, 全幅图片, 关键数字大字报, 柱状图, 折线图, 环形图, 表格, 时间线, 流程图, 结束页
+layouts match expected list: True
+ALL layout text lives in placeholders: True
+   - 封面: placeholders=['ctrTitle#0', 'subTitle#1', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 目录: placeholders=['title#0', 'body#1', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 章节页: placeholders=['title#0', 'subTitle#1', 'body#2', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 标题加正文: placeholders=['title#0', 'body#1', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 两栏: placeholders=['title#0', 'body#1', 'body#2', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 三栏卡片: placeholders=['title#0', 'body#1', 'body#2', 'body#3', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 左图右文: placeholders=['title#0', 'pic#1', 'body#2', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 全幅图片: placeholders=['pic#1', 'body#2', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 关键数字大字报: placeholders=['title#0', 'body#1', 'body#4', 'body#2', 'body#5', 'body#3', 'body#6', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 柱状图: placeholders=['title#0', 'chart#1', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 折线图: placeholders=['title#0', 'chart#1', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 环形图: placeholders=['title#0', 'chart#1', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 表格: placeholders=['title#0', 'tbl#1', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 时间线: placeholders=['title#0', 'body#5', 'body#1', 'body#6', 'body#2', 'body#7', 'body#3', 'body#8', 'body#4', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 流程图: placeholders=['title#0', 'body#1', 'body#2', 'body#3', 'body#4', 'body#5', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+   - 结束页: placeholders=['ctrTitle#0', 'subTitle#1', 'ftr#11', 'sldNum#12'] text_shapes=2 non_ph_text=[]
+spot-check 5 layouts: {"标题加正文": {"placeholders": ["title#0", "body#1", "ftr#11", "sldNum#12"], "non_placeholder_text": []}, "两栏": {"placeholders": ["title#0", "body#1", "body#2", "ftr#11", "sldNum#12"], "non_placeholder_text": []}, "三栏卡片": {"placeholders": ["title#0", "body#1", "body#2", "body#3", "ftr#11", "sldNum#12"], "non_placeholder_text": []}, "时间线": {"placeholders": ["title#0", "body#5", "body#1", "body#6", "body#2", "body#7", "body#3", "body#8", "body#4", "ftr#11", "sldNum#12"], "non_placeholder_text": []}, "流程图": {"placeholders": ["title#0", "body#1", "body#2", "body#3", "body#4", "body#5", "ftr#11", "sldNum#12"], "non_placeholder_text": []}}
+slides: 16
+chart parts (3): ['ppt/charts/chart1.xml', 'ppt/charts/chart2.xml', 'ppt/charts/chart3.xml']
+chart types: {"ppt/charts/chart1.xml": "barChart", "ppt/charts/chart2.xml": "lineChart", "ppt/charts/chart3.xml": "doughnutChart"}
+chart series counts: {"ppt/charts/chart1.xml": 3, "ppt/charts/chart2.xml": 3, "ppt/charts/chart3.xml": 1}
+chart externalData: {"ppt/charts/chart1.xml": true, "ppt/charts/chart2.xml": true, "ppt/charts/chart3.xml": true}
+chart embedded workbooks: {"ppt/charts/chart1.xml": ["../embeddings/Microsoft_Excel_Sheet1.xlsx"], "ppt/charts/chart2.xml": ["../embeddings/Microsoft_Excel_Sheet2.xlsx"], "ppt/charts/chart3.xml": ["../embeddings/Microsoft_Excel_Sheet3.xlsx"]}
+ppt/embeddings: ['ppt/embeddings/Microsoft_Excel_Sheet1.xlsx', 'ppt/embeddings/Microsoft_Excel_Sheet2.xlsx', 'ppt/embeddings/Microsoft_Excel_Sheet3.xlsx']
+slides with non-placeholder text: none
+deck content type: application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+brand_deck.potx 155.8 KB content_type=application/vnd.openxmlformats-officedocument.presentationml.template.main+xml template=True layouts=16
+guide_5pages.pptx 43.7 KB slides=5 layouts=16 table_rows=[17]
+all files < 20MB: True

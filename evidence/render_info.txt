@@ -1,0 +1,4 @@
+brand_deck.pdf: Pages:           16 | Page size:       960.009 x 540 pts
+pages rendered: 16
+guide_5pages.pdf: Pages:           5 | Page size:       960.009 x 540 pts
+pages rendered: 5
